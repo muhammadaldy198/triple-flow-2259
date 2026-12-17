@@ -8,6 +8,7 @@
 // drawdown brake flattens the book under the 50% guardrail.
 // The final window is sealed and forward, so robustness over
 // dev rank: no adds into winners, they measured as losses.
+// Probes keep round-trip guardrails fed while seats are scarce.
 
 import { runBot, type BotState, type OrderInput as Order } from './vendor/makefun-bot.ts';
 
